@@ -205,6 +205,7 @@
 | [1095-find-in-mountain-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1095-find-in-mountain-array) |
 | [1631-path-with-minimum-effort](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1631-path-with-minimum-effort) |
 | [1710-maximum-units-on-a-truck](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1710-maximum-units-on-a-truck) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
 ## Greedy
 |  |
@@ -418,6 +419,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1004-max-consecutive-ones-iii) |
 | [1095-find-in-mountain-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1095-find-in-mountain-array) |
 | [1631-path-with-minimum-effort](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1631-path-with-minimum-effort) |
+| [1870-minimum-speed-to-arrive-on-time](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1870-minimum-speed-to-arrive-on-time) |
 ## Prefix Sum
 |  |
 | ------- |
