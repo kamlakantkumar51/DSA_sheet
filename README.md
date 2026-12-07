@@ -138,6 +138,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1143-longest-common-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -220,6 +221,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1710-maximum-units-on-a-truck) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Sorting
 |  |
@@ -537,6 +539,7 @@
 | [0542-01-matrix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0542-01-matrix) |
 | [0968-binary-tree-cameras](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0968-binary-tree-cameras) |
 | [1143-longest-common-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1143-longest-common-subsequence) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Matrix
 |  |
 | ------- |
