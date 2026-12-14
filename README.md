@@ -491,6 +491,7 @@
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
 | [0445-add-two-numbers-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0445-add-two-numbers-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0628-maximum-product-of-three-numbers) |
+| [1137-n-th-tribonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1137-n-th-tribonacci-number) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3871-count-commas-in-range-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3871-count-commas-in-range-ii) |
 ## Monotonic Stack
@@ -540,6 +541,7 @@
 | [0338-counting-bits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0338-counting-bits) |
 | [0542-01-matrix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0542-01-matrix) |
 | [0968-binary-tree-cameras](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0968-binary-tree-cameras) |
+| [1137-n-th-tribonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1143-longest-common-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Matrix
@@ -572,6 +574,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1137-n-th-tribonacci-number) |
 ## Longest Common Subsequence
 |  |
 | ------- |
