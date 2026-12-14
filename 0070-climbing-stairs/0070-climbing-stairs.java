@@ -1,4 +1,3 @@
-import java.util.*;
 class Solution {
     public int climbStairs(int n) {
         int ways[] = new int[n+1];
@@ -6,11 +5,11 @@ class Solution {
         int ans = totalways(n,ways);
         return ans;
     }
-    private int totalways(int n,int ways[]){
+    private static int totalways(int n ,int ways[]){
         if(n == 0){
             return 1;
         }
-        if(n < 0 ){
+        if(n < 0){
             return 0;
         }
         if(ways[n] != -1){
