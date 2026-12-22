@@ -205,6 +205,7 @@
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0904-fruit-into-baskets) |
 | [0909-snakes-and-ladders](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0909-snakes-and-ladders) |
+| [0931-minimum-falling-path-sum](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1004-max-consecutive-ones-iii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1019-next-greater-node-in-linked-list) |
@@ -544,6 +545,7 @@
 | [0338-counting-bits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0542-01-matrix) |
+| [0931-minimum-falling-path-sum](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0931-minimum-falling-path-sum) |
 | [0968-binary-tree-cameras](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0968-binary-tree-cameras) |
 | [1137-n-th-tribonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1143-longest-common-subsequence) |
@@ -561,6 +563,7 @@
 | [0733-flood-fill](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0778-swim-in-rising-water) |
 | [0909-snakes-and-ladders](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0909-snakes-and-ladders) |
+| [0931-minimum-falling-path-sum](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1631-path-with-minimum-effort) |
