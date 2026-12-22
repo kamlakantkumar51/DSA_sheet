@@ -103,6 +103,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
+| [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
 | [0496-next-greater-element-i](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0567-permutation-in-string) |
@@ -190,6 +191,7 @@
 | [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
 | [0300-longest-increasing-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0322-coin-change) |
+| [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
 | [0417-pacific-atlantic-water-flow](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0417-pacific-atlantic-water-flow) |
 | [0496-next-greater-element-i](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0496-next-greater-element-i) |
 | [0542-01-matrix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0542-01-matrix) |
@@ -494,6 +496,7 @@
 | [0231-power-of-two](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
+| [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
 | [0445-add-two-numbers-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0628-maximum-product-of-three-numbers) |
@@ -647,6 +650,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0232-implement-queue-using-stacks) |
+| [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
 | [0705-design-hashset](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0706-design-hashmap) |
 ## Bracket Sequences
@@ -717,4 +721,8 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
