@@ -187,6 +187,7 @@
 | [0198-house-robber](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
 | [0300-longest-increasing-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0417-pacific-atlantic-water-flow) |
@@ -237,6 +238,7 @@
 | [0148-sort-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
 | [0621-task-scheduler](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0628-maximum-product-of-three-numbers) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -711,4 +713,8 @@
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0778-swim-in-rising-water) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
