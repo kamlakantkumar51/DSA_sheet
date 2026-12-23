@@ -116,6 +116,7 @@
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0904-fruit-into-baskets) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2262-total-appeal-of-a-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
 |  |
@@ -145,6 +146,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2262-total-appeal-of-a-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -560,6 +562,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1143-longest-common-subsequence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2262-total-appeal-of-a-string) |
 ## Matrix
 |  |
 | ------- |
