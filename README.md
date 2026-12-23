@@ -192,6 +192,7 @@
 | [0189-rotate-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0200-number-of-islands) |
+| [0228-summary-ranges](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
 | [0289-game-of-life](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0289-game-of-life) |
