@@ -21,6 +21,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0234-palindrome-linked-list) |
@@ -103,6 +104,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0133-clone-graph](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0138-copy-list-with-random-pointer) |
+| [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0290-word-pattern) |
@@ -663,6 +665,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0232-implement-queue-using-stacks) |
 | [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
@@ -740,4 +743,8 @@
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
