@@ -55,6 +55,7 @@
 | [0011-container-with-most-water](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -170,6 +171,7 @@
 | [0011-container-with-most-water](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0016-3sum-closest) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0046-permutations) |
