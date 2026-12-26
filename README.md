@@ -110,6 +110,7 @@
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0290-word-pattern) |
 | [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
+| [0433-minimum-genetic-mutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0433-minimum-genetic-mutation) |
 | [0496-next-greater-element-i](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0567-permutation-in-string) |
@@ -143,6 +144,7 @@
 | [0224-basic-calculator](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0224-basic-calculator) |
 | [0290-word-pattern](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0301-remove-invalid-parentheses) |
+| [0433-minimum-genetic-mutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0433-minimum-genetic-mutation) |
 | [0516-longest-palindromic-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0516-longest-palindromic-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0567-permutation-in-string) |
@@ -423,6 +425,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0417-pacific-atlantic-water-flow) |
+| [0433-minimum-genetic-mutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0433-minimum-genetic-mutation) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0542-01-matrix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0547-number-of-provinces) |
@@ -761,4 +764,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
