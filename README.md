@@ -124,6 +124,7 @@
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2262-total-appeal-of-a-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
+| [3842-toggle-light-bulbs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -237,6 +238,7 @@
 | [1710-maximum-units-on-a-truck](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1710-maximum-units-on-a-truck) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
+| [3842-toggle-light-bulbs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Greedy
 |  |
@@ -265,6 +267,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0628-maximum-product-of-three-numbers) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1710-maximum-units-on-a-truck](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1710-maximum-units-on-a-truck) |
+| [3842-toggle-light-bulbs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -647,6 +650,7 @@
 | [0067-add-binary](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0258-add-digits) |
 | [0289-game-of-life](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0289-game-of-life) |
+| [3842-toggle-light-bulbs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
