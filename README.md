@@ -144,6 +144,7 @@
 | [0091-decode-ways](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0097-interleaving-string) |
 | [0208-implement-trie-prefix-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0224-basic-calculator) |
 | [0290-word-pattern](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0301-remove-invalid-parentheses) |
@@ -345,6 +346,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0207-course-schedule) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0417-pacific-atlantic-water-flow) |
@@ -678,6 +680,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0211-design-add-and-search-words-data-structure) |
 ## Interactive
 |  |
 | ------- |
@@ -692,6 +695,7 @@
 | [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0232-implement-queue-using-stacks](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0232-implement-queue-using-stacks) |
 | [0380-insert-delete-getrandom-o1](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0380-insert-delete-getrandom-o1) |
 | [0705-design-hashset](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0705-design-hashset) |
