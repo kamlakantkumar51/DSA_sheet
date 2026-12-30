@@ -219,6 +219,7 @@
 | [0189-rotate-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
 | [0228-summary-ranges](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0274-h-index) |
@@ -546,6 +547,7 @@
 | [0171-excel-sheet-column-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0258-add-digits) |
@@ -697,6 +699,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Trie
@@ -765,6 +768,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0258-add-digits) |
 ## Topological Sort
 |  |
@@ -816,4 +820,16 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
