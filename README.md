@@ -109,6 +109,7 @@
 | [0146-lru-cache](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0146-lru-cache) |
 | [0166-fraction-to-recurring-decimal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0169-majority-element) |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
 | [0208-implement-trie-prefix-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0208-implement-trie-prefix-tree) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0290-word-pattern) |
@@ -149,6 +150,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0171-excel-sheet-column-number) |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
 | [0208-implement-trie-prefix-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0224-basic-calculator) |
@@ -174,6 +176,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0076-minimum-window-substring) |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
 | [0567-permutation-in-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1004-max-consecutive-ones-iii) |
@@ -488,6 +491,7 @@
 ## Hash Function
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
 | [0572-subtree-of-another-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0572-subtree-of-another-tree) |
 | [0705-design-hashset](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0706-design-hashmap) |
@@ -499,6 +503,7 @@
 | [0089-gray-code](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0137-single-number-ii) |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
 | [0191-number-of-1-bits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0222-count-complete-tree-nodes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0222-count-complete-tree-nodes) |
@@ -797,4 +802,16 @@
 |  |
 | ------- |
 | [0433-minimum-genetic-mutation](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0433-minimum-genetic-mutation) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
