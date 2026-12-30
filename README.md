@@ -660,6 +660,7 @@
 | [0175-combine-two-tables](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0177-nth-highest-salary) |
+| [0178-rank-scores](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0178-rank-scores) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 ## Simulation
 |  |
