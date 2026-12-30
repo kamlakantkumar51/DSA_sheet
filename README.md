@@ -124,6 +124,7 @@
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0904-fruit-into-baskets) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3842-toggle-light-bulbs) |
@@ -161,6 +162,7 @@
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2262-total-appeal-of-a-string) |
 ## Sliding Window
@@ -241,6 +243,7 @@
 | [1631-path-with-minimum-effort](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1631-path-with-minimum-effort) |
 | [1710-maximum-units-on-a-truck](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1710-maximum-units-on-a-truck) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1870-minimum-speed-to-arrive-on-time) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -285,6 +288,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0169-majority-element) |
 | [0621-task-scheduler](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0621-task-scheduler) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Tree
 |  |
 | ------- |
