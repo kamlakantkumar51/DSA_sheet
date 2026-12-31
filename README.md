@@ -147,6 +147,7 @@
 | [0076-minimum-window-substring](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0115-distinct-subsequences) |
 | [0166-fraction-to-recurring-decimal](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0171-excel-sheet-column-number) |
@@ -593,6 +594,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0120-triangle) |
