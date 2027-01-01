@@ -475,6 +475,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0778-swim-in-rising-water) |
@@ -716,6 +717,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
