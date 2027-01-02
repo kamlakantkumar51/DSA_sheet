@@ -553,6 +553,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0258-add-digits) |
@@ -841,4 +842,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0204-count-primes) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/kamlakantkumar51/DSA_sheet/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
